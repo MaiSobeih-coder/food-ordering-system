@@ -1,0 +1,34 @@
+package com.food.customer.entity;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "addresses")
+public class DeliveryAddress {
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private String id;
+
+    private String street;
+    private String city;
+    private String zipCode;
+    private boolean isDefault;
+
+    public DeliveryAddress() {}
+
+    // Getters and Setters
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
+
+    public String getStreet() { return street; }
+    public void setStreet(String street) { this.street = street; }
+
+    public String getCity() { return city; }
+    public void setCity(String city) { this.city = city; }
+
+    public String getZipCode() { return zipCode; }
+    public void setZipCode(String zipCode) { this.zipCode = zipCode; }
+
+    public boolean isDefault() { return isDefault; }
+    public void setDefault(boolean isDefault) { this.isDefault = isDefault; }
+}

@@ -1,0 +1,43 @@
+### Create Customer
+POST http://localhost:8081/api/customers
+Content-Type: application/json
+
+{
+  "firstName": "Mai",
+  "lastName": "Sobeih",
+  "email": "mai@eemail.com",
+  "phone": "0599123456"
+}
+
+### Create Restaurant
+POST http://localhost:8082/api/restaurants
+Content-Type: application/json
+
+{
+  "name": "Sanono Restaurant",
+  "location": "Gaza",
+  "workingHours": "9AM-11PM",
+  "rating": 4.5
+}
+### Add Menu Item
+POST http://localhost:8082/api/restaurants/6dc423ca-831c-45ff-85a2-754549da1bf1/menu
+Content-Type: application/json
+
+{
+  "name": "Chicken Shawerma",
+  "description": "Delicious chicken sandwich with garlic sauce",
+  "price": 8.50,
+  "category": "Sandwiches",
+  "ingredients": "Chicken, garlic sauce, pickles, pita bread",
+  "preparationTime": 10
+}
+### Create Order
+POST http://localhost:8083/api/orders
+Content-Type: application/json
+
+{
+  "customerId": "50bfa9b4-2aae-49a7-a0fb-95b68b841436",
+  "restaurantId": "6dc423ca-831c-45ff-85a2-754549da1bf1",
+  "menuItemId": "11ec4f44-3458-438e-9655-bd695bf0efdb",
+  "quantity": 2
+}
